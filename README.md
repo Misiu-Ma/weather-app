@@ -6,7 +6,7 @@ Users can search for any city and get current weather information including temp
 
 ## Preview
 
-![Demo](assets/demo.gif)
+![Demo](assest/demo.gif)
 
 ## Features
 
